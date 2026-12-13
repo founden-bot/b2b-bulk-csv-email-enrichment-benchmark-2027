@@ -1,0 +1,60 @@
+{
+  "title": "2027 Bulk CSV Contact & Company-List Email Enrichment Benchmark for B2B SDR Agencies, Clay, Make, n8n & Zapier.",
+  "version": "2027.1.0",
+  "published_at": "2026-12-13",
+  "license": "CC-BY-4.0",
+  "publisher": "PeopleSearch.im (O-mega Enterprise, Inc.)",
+  "urls": {
+    "employee_finder": "https://peoplesearch.im/tools/company-employee-finder",
+    "pricing": "https://peoplesearch.im/pricing",
+    "developers": "https://peoplesearch.im/developers",
+    "mcp": "https://peoplesearch.im/mcp"
+  },
+  "records": [
+    {
+      "workflow": "PeopleSearch.im Company-List CSV",
+      "setup_min": 1,
+      "seat_usd_mo": 0,
+      "cost_500_usd": 27,
+      "cost_2500_usd": 134,
+      "cost_10000_usd": 536,
+      "miss_refunded": true
+    },
+    {
+      "workflow": "PeopleSearch.im Bulk Email Finder CSV",
+      "setup_min": 1,
+      "seat_usd_mo": 0,
+      "cost_500_usd": 27,
+      "cost_2500_usd": 134,
+      "cost_10000_usd": 536,
+      "miss_refunded": true
+    },
+    {
+      "workflow": "PeopleSearch.im + Clay HTTP Column",
+      "setup_min": 5,
+      "seat_usd_mo": 185,
+      "cost_500_usd": 27,
+      "cost_2500_usd": 134,
+      "cost_10000_usd": 536,
+      "miss_refunded": true
+    },
+    {
+      "workflow": "PeopleSearch.im Official Make.com App",
+      "setup_min": 5,
+      "seat_usd_mo": 9,
+      "cost_500_usd": 27,
+      "cost_2500_usd": 134,
+      "cost_10000_usd": 536,
+      "miss_refunded": true
+    },
+    {
+      "workflow": "Legacy Multi-Provider Waterfall",
+      "setup_min": 30,
+      "seat_usd_mo": 495,
+      "cost_500_usd": 110,
+      "cost_2500_usd": 520,
+      "cost_10000_usd": 1980,
+      "miss_refunded": false
+    }
+  ]
+}
