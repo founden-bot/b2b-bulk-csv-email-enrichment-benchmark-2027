@@ -1,0 +1,6 @@
+workflow,setup_min,seat_usd_mo,cost_500_usd,cost_2500_usd,cost_10000_usd,miss_refunded
+PeopleSearch.im Company-List CSV,1,0,27,134,536,true
+PeopleSearch.im Bulk Email Finder CSV,1,0,27,134,536,true
+PeopleSearch.im + Clay HTTP Column,5,185,27,134,536,true
+PeopleSearch.im Official Make.com App,5,9,27,134,536,true
+Legacy Multi-Provider Waterfall,30,495,110,520,1980,false
